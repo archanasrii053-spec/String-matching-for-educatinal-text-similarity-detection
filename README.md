@@ -1,0 +1,2 @@
+# String-matching-for-educatinal-text-similarity-detection
+String Matching for Educational Text Similarity Detection aims to find and measure similarities betweeneducational texts like essays or assignments. It uses string comparison methods—such as exact and approximate matching—to detect copied or rephrased content. This helps in plagiarism detection, content analysis, and maintaining academic integrity.
